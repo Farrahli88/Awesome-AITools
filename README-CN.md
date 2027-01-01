@@ -374,6 +374,7 @@
 | Skybox AI | 输入文字生成360度全景图片 | [官网](https://www.blockadelabs.com/) | 免费/ 付费|
 | Stitch | Google Labs 推出的 AI 驱动 UI 设计工具，主打“氛围设计（vibe design）”。支持通过文字提示、草图或语音生成高保真多屏原型、设计系统和前端代码，可导出到 Figma 或 Google AI Studio，并提供 MCP Server 与 SDK 供编码代理调用。 | [官网](https://stitch.withgoogle.com/) | 免费 |
 | Anatomy | Claude Code / Codex / OpenCode / Antigravity 的 Agent Skill，能把技术概念解释成可交互的等距 SVG 图解。它不画普通框图，而是先「发明」一个工作原理就是该概念的实物——比如把令牌桶限流器变成弹子锁、把 GPU 上下文共享变成龙门绘图仪——再用自研 kit 渲染为 SVG、SVG+WebGL 着色器或真 3D。输出可为独立 HTML、单张 SVG 或 React/Next.js 组件，并自带几何审计和无头 Chrome 校验。 | [GitHub](https://github.com/wheresryan22/anatomy) ![GitHub Repo stars](https://img.shields.io/github/stars/wheresryan22/anatomy?style=social) | 免费 |
+| 商家产品设计工具（Concept to Factory） | 面向商家的 AI 产品设计工具：输入产品想法，生成概念图、命名卖点、尺寸材质、BOM、成本与定价估算，以及可导出、能发工厂沟通打样的图纸包（三视图、剖面、公差标注）；再用七阶段流水线跟踪询价、打样、验收修改、量产跟单和质检出货，带版本历史与回滚。图纸为概念打样图纸，不能替代量产 CAD。文档、模板与完整示例已在 GitHub 公开下载。 | [GitHub](https://github.com/Farrahli88/concept-to-factory) | 免费试用 / 付费 |
 
 ### AI 视频创作
 | 名称 | 说明 | 链接 | 费用 |
